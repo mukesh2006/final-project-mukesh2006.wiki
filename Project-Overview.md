@@ -3,6 +3,12 @@
 ## Overview
 This project aims to integrate the GPIO Device Driver Kernel module into yocto build and test it by controlling the LED. The project aims to include a web-server to enable controlling of the LED over tcp-ip network.
 
+### Project Goals and Motivation
+
+The primary goal of this project is to integrate a GPIO Device Driver Kernel module into a Yocto-based build system and use it to control an LED on a Raspberry Pi. This involves building the kernel module, incorporating it into the Yocto build, and testing its functionality. Furthermore, the project seeks to expand functionality by implementing a web server, allowing remote control of the LED over a TCP/IP network. 
+
+This project is motivated by the desire to deepen understanding of the Yocto build system, kernel module development, and networking concepts. By integrating these components, the project demonstrates how embedded systems can be enhanced with networking capabilities, providing practical insights into modern IoT applications. 
+
 ## Target Build System
 
 Yocto build system shall be used to build for raspberry pi.
@@ -14,6 +20,7 @@ I have purchased the hardware myself.
 
 ## Open Source Projects Used
 [Yocto](https://www.yoctoproject.org/)
+
 [Yocto Raspberry Pi layer](https://github.com/agherzan/meta-raspberrypi)
 
 ## Previously Discussed Content
