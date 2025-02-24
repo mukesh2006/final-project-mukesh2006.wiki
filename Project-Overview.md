@@ -13,8 +13,8 @@ Raspberry Pi is the target hardware platform as this has been supported [Support
 I have purchased the hardware myself.
 
 ## Open Source Projects Used
-[Yocto] (https://www.yoctoproject.org/)
-[Yocto Raspberry Pi layer] (https://github.com/agherzan/meta-raspberrypi)
+[Yocto](https://www.yoctoproject.org/)
+[Yocto Raspberry Pi layer](https://github.com/agherzan/meta-raspberrypi)
 
 ## Previously Discussed Content
 
