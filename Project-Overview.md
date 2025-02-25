@@ -45,4 +45,4 @@ Application code will be hosted in in a repository at [TBD]
 One man project 
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below
+The link for the [Project Schedule](https://github.com/users/mukesh2006/projects/9)
