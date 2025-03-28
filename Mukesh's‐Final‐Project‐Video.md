@@ -3,7 +3,7 @@
 This page provides an overview of Mukesh's contribution to the AESD Final Project IoT-Enabled GPIO Control: Integrating Kernel Modules and Web Server in a Yocto Build for Raspberry Pi. In this project, I integrated a custom kernel module to control the Raspberry Pi's GPIO via a web server running on a Yocto-built Linux system. The implementation demonstrates a practical IoT application with potential uses in smart home automation and other embedded control systems.
 
 # Video Outline
-See <TODO: insert link to video>
+[Video: IoT-Enabled GPIO Control](https://www.youtube.com/watch?v=w6oUf6kyHFA) 
 
 The video demonstrates:
 * Setup and Hardware Integration: Configuring the Raspberry Pi hardware and integrating it with the home network.
